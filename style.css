@@ -52,6 +52,7 @@ input {
   line-height: 18px;
   letter-spacing: 0%;
   vertical-align: middle;
+  padding-left: 10px;
 }
 
 #converter-btn {

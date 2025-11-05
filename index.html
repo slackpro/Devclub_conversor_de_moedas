@@ -21,13 +21,13 @@
       />
       <section id="container">
         <label class="etiquetas" for="de">Converter <b>de</b></label>
-        <select name="de" id="">
-          <option value="">R$ Real brasileiro</option>
+        <select name="de" id="converterDe">
+          <option value="BRL">R$ Real brasileiro</option>
         </select>
         <label class="etiquetas" for="para">Converter <b>para</b></label>
-        <select name="de" id="">
-          <option value="">US$ Dólar americano</option>
-          <option value="">€ Euro</option>
+        <select name="de" id="converterPara">
+          <option value="USD">US$ Dólar americano</option>
+          <option value="EURO">€ Euro</option>
         </select>
 
         <label class="etiquetas" for="valor">Valor</label>
@@ -40,19 +40,20 @@
         <button id="converter-btn">Converter</button>
 
         <section id="container_resultado">
-          <div class="resultado" id="resultado">
-            <img src="./assets/brasil 2.png" alt="" />
+          <!-- <div class="resultado" id="resultado">
+            <img id="img_1" src="./assets/euro.png" alt="" />
             <p class="moeda" id="moeda1">Real</p>
-            <p class="valor-moeda" id="valor-moeda1">R$ 10.000,00</p>
+            <p class="valor-moeda" id="valor-moeda1">0000</p>
           </div>
           <img class="seta" src="./assets/seta.png" alt="" />
           <div class="resultado">
-            <img src="./assets/dolar.png" alt="" />
+            <img id="img_2" src="./assets/dolar.png" alt="" />
             <p class="moeda" id="moeda2">Dólar Americano</p>
             <p class="valor-moeda" id="valor-moeda2">US$ 2.000,00</p>
-          </div>
+          </div> -->
         </section>
       </section>
     </main>
+    <script src="./script.js"></script>
   </body>
 </html>

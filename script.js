@@ -42,7 +42,6 @@ btn.addEventListener('click', () => {
       logo2 = `src='./assets/euro.png' alt='EURO'`;
       moeda2 = 'EURO';
     }
-
     // const valorMoeda1 = document.getElementById('valor-moeda1');
     // valorMoeda1.innerHTML = inputValor;
 

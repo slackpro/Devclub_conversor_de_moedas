@@ -1,0 +1,58 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <link rel="stylesheet" href="style.css" />
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Roboto:ital,wght@0,100..900;1,100..900&display=swap"
+      rel="stylesheet"
+    />
+    <title>Conversor de modedas</title>
+  </head>
+  <body>
+    <main>
+      <img
+        id="logo"
+        src="./assets/logo.gif"
+        alt="uma mão entregando dinheiro para a outra"
+      />
+      <section id="container">
+        <label class="etiquetas" for="de">Converter <b>de</b></label>
+        <select name="de" id="">
+          <option value="">R$ Real brasileiro</option>
+        </select>
+        <label class="etiquetas" for="para">Converter <b>para</b></label>
+        <select name="de" id="">
+          <option value="">US$ Dólar americano</option>
+          <option value="">€ Euro</option>
+        </select>
+
+        <label class="etiquetas" for="valor">Valor</label>
+        <input
+          id="valor"
+          type="text"
+          placeholder="Digite o valor que quer converter"
+        />
+
+        <button id="converter-btn">Converter</button>
+
+        <section id="container_resultado">
+          <div class="resultado" id="resultado">
+            <img src="./assets/brasil 2.png" alt="" />
+            <p class="moeda" id="moeda1">Real</p>
+            <p class="valor-moeda" id="valor-moeda1">R$ 10.000,00</p>
+          </div>
+          <img class="seta" src="./assets/seta.png" alt="" />
+          <div class="resultado">
+            <img src="./assets/dolar.png" alt="" />
+            <p class="moeda" id="moeda2">Dólar Americano</p>
+            <p class="valor-moeda" id="valor-moeda2">US$ 2.000,00</p>
+          </div>
+        </section>
+      </section>
+    </main>
+  </body>
+</html>
